@@ -29,7 +29,14 @@ On the other hand, MVC make us focus on our own task.
 
 ### How we allocate our task
 (temporary)
+
 DwayneTen: front-end design and the Views layer.
+
 Mimikami: Controller layer.
+
 Miki: Controller layer and ViewModel.
+
 Zhang Cong: Model layer and AccessData.
+
+###License
+MIT

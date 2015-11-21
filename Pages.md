@@ -1,0 +1,6 @@
+- [x] Sign up page
+- [ ] Layout page
+- [ ] Sign in page/popup
+- [ ] Article Page
+- [ ] Test page
+- [ ] Manage Page

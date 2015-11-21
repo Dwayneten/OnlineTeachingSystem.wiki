@@ -10,24 +10,24 @@ Here are the member list:
 - [Miki](#)
 - [Zhang Cong](#)
 
-## What frameworks and/or technique we are using
+### What frameworks and/or technique we are using
 
-###front-end
+####front-end
 - Boostraps
 - jQuery
 
-###back-end
+####back-end
 - ASP.NET
 - MVC
 
-## Why use them
+### Why use them
 Using front-end framework, we can build pretty user interface easy and fast.
 
 Using MVC pattern instead of WebForm to get complete control over HTML and more support of JavaScript.
 
 On the other hand, MVC make us focus on our own task.
 
-## How we allocate our task
+### How we allocate our task
 (temporary)
 DwayneTen: front-end design and the Views layer.
 Mimikami: Controller layer.

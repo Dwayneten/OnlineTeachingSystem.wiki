@@ -1,5 +1,7 @@
 - [ ] Login
 - [ ] Signup
+  - [x] Signup Page
+  - [ ] Logic
 - [ ] User Manage
 - [ ] Comment System
 - [ ] Test System

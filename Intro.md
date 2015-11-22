@@ -10,7 +10,7 @@ Here are the member list:
 - [Miki](#)
 - [Zhang Cong](#)
 
-### What frameworks and/or technique we are using
+### What frameworks or/and technique we are using
 
 ####front-end
 - Boostraps

@@ -1,8 +1,11 @@
 - [ ] Login
 - [ ] Signup
-  - [x] Signup Page
+  - [x] Signup page
   - [ ] Logic
 - [ ] User Manage
 - [ ] Article System
+  - [x] Article page
+  - [ ] Article List
+  - [ ] Logic and route
 - [ ] Comment System
 - [ ] Test System

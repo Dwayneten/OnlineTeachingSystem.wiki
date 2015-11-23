@@ -13,7 +13,7 @@ Constants       | `static final int MAX_PARTICIPANTS = 10;`
 
 ### UserInfo
 
-Description | Key
+Description | Key name
 ----------- | ---
 用户昵称 | NickName
 密码 | Password

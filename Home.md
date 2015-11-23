@@ -27,6 +27,8 @@ Using MVC pattern instead of WebForm to get complete control over HTML and more 
 
 On the other hand, MVC make us focus on our own task.
 
+> Reference: [WebForms-vs-MVC](http://www.codeproject.com/Articles/528117/WebForms-vs-MVC)
+
 ### How we allocate our task
 (temporary)
 

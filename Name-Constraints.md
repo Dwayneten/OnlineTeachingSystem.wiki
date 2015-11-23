@@ -9,7 +9,7 @@ Constants       | `static final int MAX_PARTICIPANTS = 10;`
 
 ## Data base table naming conventions
 
-**Data base name: `OTSDB`**
+### Data base name: `OTSDB`
 
 ### UserInfo
 

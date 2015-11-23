@@ -1,3 +1,5 @@
+Use [CamelCase](https://en.wikipedia.org/wiki/CamelCase). :camel:
+
 ## Basic naming conventions
 
 Identifier type | Examples

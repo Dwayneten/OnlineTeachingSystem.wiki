@@ -1,7 +1,7 @@
 - [ ] Login
 - [ ] Signup
   - [x] Signup page
-  - [ ] Logic
+  - [x] Logic
 - [ ] User Manage
 - [ ] Article System
   - [x] Article page

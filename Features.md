@@ -1,5 +1,5 @@
-- [ ] Login
-- [ ] Signup
+- [x] Login
+- [x] Signup
   - [x] Signup page
   - [x] Logic
 - [ ] User Manage

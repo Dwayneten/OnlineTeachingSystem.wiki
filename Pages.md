@@ -1,6 +1,6 @@
 - [x] Sign up page
-- [ ] Layout page
-- [ ] Sign in page/popup
+- [x] Layout page
+- [x] Sign in page/popup
 - [ ] Article
  - [x] Article page
  - [ ] Article list

@@ -7,8 +7,8 @@ In order to make the development easier and practice our teamwork skill in the m
 Here are the member list:
 - [DwayneTen](https://github.com/Dwayneten)
 - [Mimikami](https://github.com/mimikami)
-- [Miki](#)
-- [Zhang Cong](#)
+- [Miki](https://github.com/HuaFeng-Miki)
+- [Zhang Cong](https://github.com/zc950514)
 
 ### What frameworks or/and technique we are using
 
@@ -32,13 +32,13 @@ On the other hand, MVC make us focus on our own task.
 ### How we allocate our task
 (temporary)
 
-DwayneTen: front-end design and the Views layer.
+DwayneTen: front-end design, Views and ViewModel, a little part of controller also.
 
-Mimikami: Controller layer.
+Mimikami: Controller and model layer.
 
-Miki: Controller layer and ViewModel.
+Miki: Controller and model as well as data access layer.
 
-Zhang Cong: Model layer and AccessData.
+Zhang Cong: Model and data access layer.
 
 ###License
 MIT

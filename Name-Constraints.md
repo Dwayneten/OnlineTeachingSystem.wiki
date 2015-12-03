@@ -42,7 +42,6 @@ Description | Key name
 第二个选项 | Second
 第三个选项 | Third
 第四个选项 | Fourth
-题目总数 | ProblemTotal
 
 ### ExamList
 Description | Key name

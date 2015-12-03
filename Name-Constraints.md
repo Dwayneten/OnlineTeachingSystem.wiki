@@ -31,3 +31,22 @@ Description | Key name
 作者 | Author
 创建时间 | CreateDate
 内容 | Content
+
+### Exam
+Description | Key name
+----------- | ---
+考试科目 | ExamName
+考试题目 | Problem
+题目属性| ProblemProperty
+第一个选项 | First
+第二个选项 | Second
+第三个选项 | Third
+第四个选项 | Fourth
+题目总数 | ProblemTotal
+
+### ExamList
+Description | Key name
+----------- | ---
+ | 
+ | 
+ | 

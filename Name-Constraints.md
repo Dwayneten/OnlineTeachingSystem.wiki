@@ -35,6 +35,7 @@ Description | Key name
 ### Exam
 Description | Key name
 ----------- | ---
+题目编号 | ExamID
 考试科目 | ExamName
 考试题目 | Problem
 题目属性| ProblemProperty
@@ -42,7 +43,7 @@ Description | Key name
 第二个选项 | Second
 第三个选项 | Third
 第四个选项 | Fourth
-
+题目答案 | Answer
 ### ExamList
 Description | Key name
 ----------- | ---

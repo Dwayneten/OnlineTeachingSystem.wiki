@@ -47,6 +47,7 @@ Description | Key name
 ### ExamList
 Description | Key name
 ----------- | ---
- | 
- | 
- | 
+邮箱 | Mail
+考试科目 | ExamName
+考试时间 | StartTime
+考试时长 | Duration

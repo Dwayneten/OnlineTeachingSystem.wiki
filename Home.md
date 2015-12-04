@@ -30,15 +30,7 @@ On the other hand, MVC make us focus on our own task.
 > Reference: [WebForms-vs-MVC](http://www.codeproject.com/Articles/528117/WebForms-vs-MVC)
 
 ### How we allocate our task
-(temporary)
 
-DwayneTen: front-end design, Views and ViewModel, a little part of controller also.
-
-Mimikami: Controller and model layer.
-
-Miki: Controller and model as well as data access layer.
-
-Zhang Cong: Model and data access layer.
-
+Check the [commits history graph](https://github.com/Dwayneten/OnlineTeachingSystem/network)
 ###License
 MIT

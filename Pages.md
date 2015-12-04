@@ -1,8 +1,10 @@
 - [x] Sign up page
 - [x] Layout page
 - [x] Sign in page/popup
-- [ ] Article
+- [x] Article
  - [x] Article page
- - [ ] Article list
-- [ ] Test page
-- [ ] Manage Page
+ - [x] Article list
+- [x] Exam page
+ - [x] Exam page
+ - [x] Exam list
+- [x] Profile Page

@@ -21,6 +21,7 @@ Description | Key name
 用户昵称 | NickName
 密码 | Password
 邮箱 | Mail
+年级 | Grade
 
 ### Article
 
@@ -44,10 +45,11 @@ Description | Key name
 第三个选项 | Third
 第四个选项 | Fourth
 题目答案 | Answer
+
 ### ExamList
 Description | Key name
 ----------- | ---
-邮箱 | Mail
+年级 | Grade
 考试科目 | ExamName
 考试时间 | StartTime
 考试时长 | Duration

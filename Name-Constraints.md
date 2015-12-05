@@ -45,6 +45,7 @@ Description | Key name
 第三个选项 | Third
 第四个选项 | Fourth
 题目答案 | Answer
+题目分数 | Score
 
 ### ExamList
 Description | Key name
